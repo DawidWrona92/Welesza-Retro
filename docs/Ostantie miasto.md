@@ -1,5 +1,5 @@
 # Ostatnie Miasto — dokument projektowy WiP
-**Wersja 0.2 | 30.11.2026 | Status: WiP, do iteracji z autorem.**
+**Wersja 0.3 | 30.11.2026 | Status: WiP, do iteracji z autorem.**
 
 Dokument rozwija [Biblię świata I](swiat.md#międzyświat--centralny-motyw-horroru-wschodniego-decyzja-autora-doprecyzowanie-05112026) i [Biblię świata II](welesza.md#ostatnie-miasto-na-wschodzie--pozory-normalności-pośród-majaku-decyzja-autora-05112026). Nie zastępuje Biblii, nie zmienia kanonu dema. Nazwa własna miasta nadal nieustalona; nazwy dzielnic robocze.
 
@@ -16,6 +16,11 @@ Dokument rozwija [Biblię świata I](swiat.md#międzyświat--centralny-motyw-hor
 - Dzika wielokondygnacyjna zabudowa; wcześniejsze ograniczenie do 1–2 kondygnacji odrzucone.
 - Motyw nadrzędny (słowa autora, z korektą literówek): „Wydarcie puszczy każdego centymetru jest trudniejsze niż zbudowanie domu w chmurach”.
 
+- Inspiracja funkcjonalna: pogranicze nad Renem w epoce Augusta i wypraw Germanika, zamiast Amazonii jako głównego wzorca funkcjonowania miasta. Amazonia pozostaje drugorzędną analogią genezy obozowiska, zapisaną w Biblii.
+- Miasto posiada Upadłą Dzielnicę: spalone i zniszczone ruiny jednej z większych dzielnic wschodnich, która rozwijała się w okresie największego rozkwitu. Najstarsi mieszkańcy pamiętają tragedię, ale nie chcą o niej opowiadać.
+- Sprzeczne opowieści: mgła zabrała mieszkańców; mieszkańcy jednej nocy oszaleli i pomordowali siebie oraz bliskich. Nikt nie zna pewnej przyczyny. Motyw Morii (zbyt chciwe poszukiwanie pozostałości Imperium, naruszenie czegoś, czego nie należało ruszać) jest kluczowym kierunkiem dramaturgicznym i miejską legendą, nie ujawnionym wyjaśnieniem kosmologii. „Puszcza wygrała bitwę z miastem” — autorski motyw klęski ekspansji.
+- Cmentarz stanowi osobną, bardzo mroczną lokację. Nie jest zamiennikiem Upadłej Dzielnicy.
+
 **[PROPOZYCJE WiP]** Wszystkie pozostałe liczby, wymiary, nazwy robocze, władza, zasady dostępu, organizacja pracy, szczegółowe rozmieszczenie i sceny są propozycjami. Nie ustanawiają nowych faktów kosmologicznych.
 
 ## 1. Położenie i makrogeografia
@@ -24,19 +29,21 @@ Miasto zajmuje nieregularny, podłużny pas skalistej terasy nad rzeką u podnó
 
 Miasto ma kształt ściśniętego, poszarpanego klina/pasa, z długą osią zachód–wschód. Żadnej regularnej siatki ani kolistego obwodu. Z północy nie da się rozbudować ulic na płasko; z południa brakuje lądu, na wschodzie i zachodzie puszcza. Nie potwierdzamy magicznej przyczyny nieudanych ekspansji: mieszkańcy przywołują błoto, korzenie, osuwiska, zwierzęta, zniknięcia, strach i różne wierzenia. W lesie można polować, zbierać i podróżować, lecz nie zakładać trwałego nowego pasa zabudowy ani pól. Zakaz nie oznacza niewidzialnej ściany gameplayowej.
 
-Schemat orientacyjny (nie mapa produkcyjna):
+Schemat orientacyjny (nie mapa produkcyjna); [mapa dzielnic v0.3 — SVG](ostatnie-miasto-mapa.svg), plik uzupełniający projektu:
 ```text
-                      PÓŁNOC: MASYW
-           wykute izby / schody / wiszące domy
-            ┌── GÓRNE MIASTO ──┐
-            │ dawne fundamenty │   półki skalne
-ZACHÓD → [brama][Stare][Targ][Dolne][Próg] [brama] → WSCHÓD
-          [przedbramie w obrębie umocnień]   → puszcza
-              [Nadbrzeże / składy]
-              pomosty / domy na palach
-~~~~~~~~~~~~~~~~~~~~ RZEKA ~~~~~~~~~~~~~~~~~~~~~~~~~~~
-                      POŁUDNIE
+                               PÓŁNOC: MASYW
+         wykute izby / schody / wiszące domy    [Cmentarz na półce]
+                 [Górne Miasto / fundamenty Imperium]       |
+                       |                               [UPADŁA]
+ZACHÓD → [brama][Przedbramie][Stare][Targ][Dolne] [mur] [DZIELNICA]
+                              |              \        [ruiny dawnej bramy]
+                              |               [Próg Wschodu] → brama → WSCHÓD
+                       [Nadbrzeże / składy] ------ obejście
+                       [Osada na Palach]
+~~~~~~~~~~~~~~~~~~~~~~~~~~ RZEKA ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                               POŁUDNIE
 ```
+Układ WiP: Upadła Dzielnica zajmuje historyczny wschodni klin wewnątrz dawnego obwodu. Obecny mur odcina główne wejścia do ruin. Próg Wschodu to czynny, strzeżony korytarz na południowej krawędzi dawnych kwartałów, z nową bramą na obejściu; dzięki temu normalne wyprawy nie wymagają każdorazowego przechodzenia przez ruiny. Dawna brama może nadal stać w ruinach. Cmentarz proponuje się na osobnej, ciasnej skalnej półce nad wschodnią częścią miasta, dostępnej od żywej zabudowy bez obowiązkowego wejścia w Upadłą Dzielnicę. Nie rozbudowujemy go w puszczę. Położenie cmentarza i przebieg obejścia do zatwierdzenia.
 Zachodnie i wschodnie bramy są wąskimi gardłami, nie rozległymi placami. Wczesne mury przecinają wnętrze późniejszego miasta, nowsze umocnienia wykorzystują urwiska. Zewnętrzny obrys jest nieciągły tam, gdzie masyw i rzeka realnie ograniczają dostęp; wodę kontroluje straż.
 
 ## 2. Skala i przekrój pionowy
@@ -45,8 +52,8 @@ Zachodnie i wschodnie bramy są wąskimi gardłami, nie rozległymi placami. Wcz
 |---|---|
 | Stali mieszkańcy | 2700 (przedział do testów 2400–3000; wcześniej 3500) |
 | Przyjezdni w sezonie | 200–400 |
-| Obrys maksymalny lądowy | ok. 600 × 220–280 m, nieregularny |
-| Lądowy rzut zabudowy wraz z ulicami | 10–13 ha; nie prostokąt |
+| Obrys maksymalny lądowy | ok. 600 × 220–280 m, nieregularny; roboczo dla czynnego miasta, historyczny obwód z ruinami do rozrysowania |
+| Lądowy rzut czynnej zabudowy wraz z ulicami | 10–13 ha; nie prostokąt; powierzchnia ruin i cmentarza do osobnego bilansu |
 | Pomosty i zabudowa nad wodą | ok. 1–2 ha w rzucie; nie cała szerokość rzeki |
 | Różnica wysokości między wodą i dzielnicą elity | 25–45 m |
 | Najwyższe dostępne gniazda mieszkalne | 60–80 m ponad rzeką; masyw wznosi się znacznie wyżej |
@@ -67,7 +74,7 @@ Główna świątynia i siedziba rady stoją na najstabilniejszym tarasie; elita 
 
 ## 4. Dzielnice i zarządzanie lokalne
 
-Siedem dzielnic funkcjonalnych; ich granice mogą się pokrywać w pionie. Liczby sumują się do 2700 i są robocze.
+Siedem czynnych dzielnic funkcjonalnych, jedna martwa dzielnica historyczna oraz odrębna strefa cmentarza (nie dzielnica administracyjna). Granice mogą się pokrywać w pionie. Liczby czynnych dzielnic sumują się do 2700 i są robocze.
 
 | Dzielnica | Stali mieszkańcy | Funkcja i układ | Oficjalny zarząd / faktyczne wpływy | Dostęp |
 |---|---:|---|---|---|
@@ -78,13 +85,43 @@ Siedem dzielnic funkcjonalnych; ich granice mogą się pokrywać w pionie. Liczb
 | Górne Miasto | 370 | Stare tarasy na fundamencie Imperium, siedziba rady, świątynia, najtrwalsze rezydencje, chronione cysterny; nad nimi przyczepione do masywu dzikie domy | Naczelnik i rada / stare rody i kupcy; skrajne półki pod dozorem gospodarzy | Tarasy elity za wewnętrzną bramą; część wyższych biednych gniazd osiągalna innymi schodami |
 | Nadbrzeże i Osada na Palach | 340 | Mała osada rybacka (ok. 120 z 340), pomosty, łodzie, składy, wędzarnie, sieci, warsztaty napraw; bez wielkiego portu morskiego | Starszy nadrzeczny / rybacy, przewoźnicy i właściciele składów | Otwarte za dnia; pomosty robocze i składy kontrolowane |
 | Próg Wschodu | 160 | Strażnica, koszary, składy wyprawowe, lazaret, chram, ostatnia brama | Dowódca wschodni / straż, przewodnicy i kapłani | Ulica otwarta, przedbramie wschodnie ograniczone |
+| Upadła Dzielnica | 0 stałych, legalnych mieszkańców | Dawna dzielnica ekspedycyjno-handlowa; pożar, ruiny, ocalałe wnętrza, stara droga i dawna brama | Formalnie straż wschodnia / brak czynnego zarządu, tabu i nielegalne wyprawy | Pół-zakazana, kontrolowana, nie całkowicie niedostępna |
+| Cmentarz (strefa) | 0 | Ciasna nekropolia na skalnej półce (WiP), obrzędy i pamięć | Opiekun pochówków i świątynie (WiP) | Kontrolowany obyczajem; godziny i zasady do ustalenia |
 | **Razem** | **2700** | | | |
 
-Półki ponad Górnym Miastem to podobszar górnej zabudowy i Dolnego Miasta, nie ósma dzielnica. Domy w skale obejmują wykorzystane naturalne wnęki, ręcznie pogłębione izby i przybudówki na zastrzałach. Dostęp częściowo po drabinach, schodach wykutych w kamieniu i drewnianych galeriach. Najwyższe gniazda nie są symbolem bogactwa, lecz dowodem, że brakuje miejsca. Posiadacz trwałej platformy ma większą wartość niż właściciel domu wiszącego nad przepaścią.
+Półki ponad Górnym Miastem to podobszar górnej zabudowy i Dolnego Miasta, nie osobna dzielnica administracyjna. Domy w skale obejmują wykorzystane naturalne wnęki, ręcznie pogłębione izby i przybudówki na zastrzałach. Dostęp częściowo po drabinach, schodach wykutych w kamieniu i drewnianych galeriach. Najwyższe gniazda nie są symbolem bogactwa, lecz dowodem, że brakuje miejsca. Posiadacz trwałej platformy ma większą wartość niż właściciel domu wiszącego nad przepaścią.
+
+### 4A. Upadła Dzielnica — rana miasta
+
+**Status autorski:** istnienie, wschodnie położenie, wielkość i rozkwit w przeszłości, ruiny i spalenie, nieustalona przyczyna, sprzeczne opowieści, milczenie najstarszych oraz motyw chciwości i klęski wobec puszczy są przyjętym kierunkiem. Szczegóły poniżej to rozwinięcie WiP zaakceptowanego pomysłu, nie odpowiedzi na tajemnicę.
+
+To ruiny miasta, które nadal trwa obok nich. Nie slumsy ani odległa, przypadkowa ruina: jeden z najważniejszych kwartałów dawnych czasów, widoczny z żywych ulic. Proponowana dawna funkcja: dzielnica ekspedycyjno-handlowa, symbol ambicji i bogactwa, z domami przewodników, rodzin kupieckich, składami wyprawowymi, warsztatami, noclegowniami, miejscami kultu i wejściami do starych konstrukcji. To tu skupiały się poszukiwania pozostałości Imperium. Dzisiaj mieszkańcy nie odzyskują nawet tego cennego gruntu, choć inne dzielnice są przepełnione. Utrata dzielnicy wzmacnia przyczynę ekspansji pionowej i na wodę.
+
+**Chronologia WiP:** tragedia około 40–60 lat przed współczesnością, roboczo 45–50 lat, aby najstarsi ludzie mogli pamiętać wydarzenie jako dzieci lub młodzi dorośli. W grze żadnej wszechwiedzącej daty: różne wspomnienia. Świadek nie musi znać przyczyny; może pamiętać pożar, zamknięcie bram, krewnych, którzy nie wrócili, i ciszę, która nastąpiła. Nie dodajemy niezwykłej długowieczności bez decyzji autora.
+
+**Cztery wersje wydarzeń (wszystkie niepotwierdzone):**
+1. Pewnej nocy przyszła mgła i zabrała mieszkańców.
+2. Wszyscy oszaleli i pomordowali siebie oraz najbliższych.
+3. Był wielki pożar, a resztę dopowiedziały strach i plotki — możliwa wersja uspokajająca rady/straży, nie ustalone stanowisko władz.
+4. Ludzie za chciwie szukali tego, co pozostawiło Imperium, obudzili coś, czego nigdy nie powinni byli ruszać. Inspiracja: krasnoludy w Morii; chciwość i pycha przekraczają granicę poznania, bez kopiowania Balroga, krasnoludów ani konkretnej kosmologii. Nie ustalamy, czy coś zostało dosłownie obudzone, co to było i czy istnieje związek przyczynowy z Imperium. Nie ma questa, przedmiotu, retrospekcji ani finałowego bossa, który potwierdza jedną wersję.
+
+**„Puszcza wygrała bitwę z miastem.”** To sformułowanie autorskie opisuje rzeczywistą utratę dzielnicy i złamanie ambicji ekspansji, nie dowód świadomej woli lasu. Miasto nadal żyje i nie jest całkowicie pokonane.
+
+**Stan ruin i język artystyczny:** spalone szkielety dachów, zwęglone belki, zawalone piętra i kładki, kamienne przyziemia, gruz na ciasnych ulicach, schody urwane w powietrzu, dawne studnie i chramy, zarośnięte dziedzińce, wilgoć, mech, korzenie i powracające drzewa. Kontrast: część domów nie jest spalona i wygląda na porzuconą nagle, naczynia, zamknięte skrzynie, liny wyprawowe, drzwi zabite od wewnątrz, zabawki jako ślady życia (bez epatowania krzywdą). Mgła miejscowa i okresowa, nie stała zasłona ani dowód sprawcy. Zachować dawną gęstość i topografię, czytelne drogi po gruzie oraz możliwość odwrotu.
+
+**Dostęp i instytucje:** pół-zakazany obszar za wtórnym murem, wejścia obserwowane przez straż, nie całkowicie zapieczętowany. Dozwolone wyjątki i nielegalne wejścia do decyzji; szabrownicy, badacze, kapłani, przewodnicy i krewni mogą mieć własne powody, by tam wrócić. Rada unika tematu i chroni stabilność handlu; najstarsi milczą z różnych powodów, nie obowiązkowo przez spisek; młodsi znają legendy. Straż odpowiada za granicę ruin, nie prowadzi normalnych patroli w ich wnętrzu. Kupcy obawiają się utraty reputacji, kapłani spierają się o rytuały, badacze o wartość dawnych reliktów.
+
+**Bank landmarków (nie kanon):** spalony plac wypraw; dom przewodników ze znakami dawnych szlaków; zawalony skład; osmalony chram; martwa studnia; dawny wschodni wjazd; opuszczone domy na tarasach; zasypane zejście ku reliktom. Brak wskazania rzeczywistego miejsca „przebudzenia”. Przykładowe zadania: odzyskać rodzinną pamiątkę, odszukać zaginionego szabrownika, zabezpieczyć wspólną podporę przy granicy ruin, zestawić sprzeczne wspomnienia bez ustalenia prawdy. Nagrody są materialne lub społeczne, nie odpowiedzią na tajemnicę.
+
+Dawna nazwa dzielnicy otwarta (Wschodni Targ, Nowy Trakt, Brama Wypraw — wyłącznie kandydaci opisowi). „Upadła Dzielnica” pozostaje nazwą roboczą i może funkcjonować jako obecne potoczne miano.
+
+### 4B. Cmentarz — osobny rodzaj grozy
+
+Autorska decyzja: bardzo mroczne miejsce. WiP: zwarta, stara nekropolia na skalnej półce nad wschodnią częścią miasta, z zachowanym przejściem z czynnego miasta. Bez rozległych pól grobów w puszczy; tarasy, ciasne groby, nisze w skale, mała kostnica i miejsce obrzędów, kolejne warstwy pochówków oraz opieka nad pamięcią. Ostateczny obrządek, położenie, rozmiar i liczba grobów pozostają otwarte. Groza śmierci, żałoby i pamięci, nie powtórzenie spalonych ruin. Nie potwierdzamy, że cmentarz jest źródłem międzyświata. Działa jako odrębna strefa z własnym landmarkiem, a nie dziewiąta zamieszkana dzielnica.
 
 ## 5. Komunikacja i dostęp gracza
 
-- Jedna czytelna oś Traktu od zachodniej bramy przez targ do wschodniej; niekoniecznie prosta. Alternatywy: nadbrzeżne pomosty, schody, przejścia pod budynkami, galerie, kładki ponad ulicami. Co najmniej dwie drogi do ważnych publicznych punktów, o ile nie jest to celowo kontrolowana brama.
+- Jedna czytelna oś Traktu od zachodniej bramy przez targ do czynnej wschodniej bramy; niekoniecznie prosta. Dawny prostszy przebieg przecina Upadłą Dzielnicę i jest odcięty; czynne obejście przez Próg Wschodu nie wymaga eksploracji ruin. Cmentarz ma osobne kontrolowane dojście od żywej zabudowy. Alternatywy: nadbrzeżne pomosty, schody, przejścia pod budynkami, galerie, kładki ponad ulicami. Co najmniej dwie drogi do ważnych publicznych punktów, o ile nie jest to celowo kontrolowana brama.
 - Brama Górnego Miasta jak funkcjonalny odpowiednik Górnego Miasta w Gothicu II. Dostęp przez zaproszenie, zaufanie kupca, służbę straży, świątynię, uznanie wspólnoty lub nielegalne przejście. Bez przymusu wyboru jednej frakcji. Strefa bogaczy nie obejmuje wszystkich wyższych półek.
 - Zachodnia kontrola: przybysz przedstawia cel, towar, porę przyjazdu. Nocą brama zamykana; spóźnieni nocują w wydzielonej strefie bramnej, nie na otwartym leśnym przedpolu.
 - Wschodnia kontrola: straż sprawdza przygotowanie wypraw, świadectwa i powroty. Znaki, tabliczki i ustna ewidencja; nie ustanawiamy biurokracji państwowej ani magicznej kontroli. Wyjście uzasadnione fabularnie; nie założenie obowiązkowej trasy bohatera.
@@ -122,11 +159,11 @@ Roboczy test spójności logistycznej: przy 2700 mieszkańcach i średnio 2200 k
 - Transport pionowy: wciągarki linowe, kosze i kołowroty dla ładunków, nie obowiązkowe windy pasażerskie; rampy towarowe tam, gdzie możliwe. Drewniane schody zakotwione w skale, galerie podparte zastrzałami i przyziemia z trwałego kamienia. Każdy zwis ma czytelną konstrukcję nośną, nie budynek unoszący się w powietrzu.
 - Pożar: szczególne zagrożenie gęstej drewnianej zabudowy. Wspólne paleniska, dyżury, zbiorniki, narzędzia, krótkie przerwy ogniowe wymuszone przy schodach i placach, osobne składy łatwopalne. Gęstość nie oznacza braku dróg ewakuacji.
 - Odpady: wyznaczone punkty gromadzenia, wykorzystanie popiołu i resztek, wywóz nieczystości z dala od ujęć, żadnych wielkich wysypisk w puszczy. Dym, wilgoć, hałas i przecieki jako konsekwencje zagęszczenia.
-- Pochówki: brak rozległego cmentarza za miastem. Do decyzji mała nekropolia na półce, wykute nisze, kostnica albo miejscowy obrzęd; nie potwierdzamy religii ani związku pochówków z anomaliami.
+- Pochówki: odrębny, bardzo mroczny cmentarz (decyzja autora), bez rozległego cmentarza za miastem. Proponowana nekropolia na półce, nisze i kostnica zgodnie z §4B; obrządek do ustalenia, nie potwierdzamy związku pochówków z anomaliami.
 
 ## 9. Straż, fortyfikacje i religia
 
-Proponowana straż 135 osób: uliczna 40, zachodnia 25, wschodnia 30, górne tarasy 15, nadrzeczna 15, dowództwo i rezerwa 10; dyżury i zmiany, nie wszyscy na służbie jednocześnie. Doraźna pomoc mieszkańców ok. 200–300, bez stałej armii. Zachodnie umocnienia wykorzystują stare wały i kolejne przybudówki; wschodnie najmocniejsze w istniejących wąskich przejściach; północ skała z kontrolowanymi schodami, południe umocnione pomosty i punkty dostępu. Stare mury pozostają widoczne w zabudowie. Nikt nie wie, czy obrona chroni przed międzyświatem.
+Proponowana straż 135 osób: uliczna 40, zachodnia 25, wschodnia 30, górne tarasy 15, nadrzeczna 15, dowództwo i rezerwa 10; dyżury i zmiany, nie wszyscy na służbie jednocześnie. Doraźna pomoc mieszkańców ok. 200–300, bez stałej armii. Zachodnie umocnienia wykorzystują stare wały i kolejne przybudówki; wschodnie najmocniejsze w istniejących wąskich przejściach, z wtórnym murem odcinającym Upadłą Dzielnicę i strzeżonym obejściem; północ skała z kontrolowanymi schodami, południe umocnione pomosty i punkty dostępu. Stare mury pozostają widoczne w zabudowie. Nikt nie wie, czy obrona chroni przed międzyświatem.
 
 Religia wielokultowa (propozycja): główny chram na starym tarasie, chram bramy wschodniej, drobne miejsca kultu w Starym Obozowisku, kapliczki nadrzeczne, obrzędy domowe. Bez jednego obowiązkowego panteonu i potwierdzania skuteczności rytuałów. Kościół zachodu może mieć pojedynczych przybyszów, bez ustalonej formalnej władzy. Obrzędy powiązane z dostawami, odpływaniem łodzi, zmianą straży, pożarami i powrotem wypraw.
 
@@ -135,11 +172,17 @@ Religia wielokultowa (propozycja): główny chram na starym tarasie, chram bramy
 1. Obóz na dawnych kamiennych platformach.
 2. Pierwsze stałe domy, zabezpieczenie wody i przejścia; dawne rody zyskują najlepsze działki.
 3. Rozrost handlu i zabudowy w wąskim pasie lądu; kolejne mury i małe place.
-4. Próby ekspansji w puszczę nie pozwalają utrzymać nowych terenów. Zaczyna się zagęszczanie, rozbudowa pięter i wykorzystywanie półek skalnych.
+4. Okres największego rozkwitu: rozbudowa wschodniej dzielnicy wyprawowej i rosnąca fascynacja reliktami Imperium. Katastrofa niszczy dzielnicę, a miasto traci część historycznego obszaru. Przyczyna nierozstrzygnięta. Próby dalszej ekspansji nie pozwalają utrzymać nowych terenów; zamknięcie ruin i utrata przestrzeni nasilają zagęszczanie, rozbudowę pięter i wykorzystanie półek skalnych.
 5. Rybackie pomosty przekształcają się w osadę na palach; w górę powstają coraz bardziej karkołomne przybudówki. Stare mury stają się ścianami domów.
 6. Dzisiejsza ciasna cywilizacja: władza i najstarsze kamienie na stabilnych tarasach, bieda w najniższych i najwyższych, handel oraz obrzędy podtrzymują życie.
 
 Roboczy wiek 150–200 lat jako ocena twórców do zatwierdzenia, nie data narratora; w grze sprzeczne przekazy rodzin. Nie przesądzamy momentu ani przyczyny przenikania międzyświata.
+
+### 10A. Inspiracja nadreńska
+
+Pogranicze rzymskie nad Renem w czasach Oktawiana Augusta i wypraw Germanika (14–16 n.e., już za Tyberiusza) jest głównym wzorcem funkcjonalnym: arteria rzeczna, logistyka, handel, straż, cywilne osadnictwo, wyprawy w głąb nieznanego i granica zdolności ekspansji. Dolina środkowego Renu inspiruje topografię skał, rzeki i zalesionych zboczy. Ostatnie Miasto nie jest rzymskim obozem ani kopią Germanii; brak kolonizacji rolniczej, słowiańska architektura i nierozstrzygnięta natura Imperium są odrębne. Nie ustanawiamy historii rzymskiej jako historii Weleszy. Amazonia pozostaje drugorzędnym wzorcem genezy osady podróżników. Kiowosad — gęstość; Khorinis — hierarchia i dostęp; Silent Hill — przenikanie koszmaru; Moria — pycha eksploracji i utrata dawnych ambicji.
+
+Konsekwencja ekonomiczna WiP: rzeka i Nadbrzeże mają strategiczną rolę; przewoźnicy i składy mogą równoważyć władzę kupców i straży. Możliwe ślady nieudanych dawnych faktorii i strażnic poza miastem, nie czynne osady rolnicze ani obowiązkowe lokacje. Żeglowność i przebieg rzeki nadal do ustalenia.
 
 ## 11. Kierunek artystyczny i reguły level designu
 
@@ -161,7 +204,8 @@ Normalność jest głównym motywem. Większość działań ma sens: ludzie jedz
 
 - Nazwa własna, nazwa masywu i rzeki, dokładny region, położenie względem Starego Serca i Niemiru.
 - Akceptacja skali, wysokości i ustroju; weryfikacja bilansu dostaw oraz żeglowności; przepustowość schodów i sezonowych szlaków.
-- Właściwy plan w rzucie i przekroju (dzielnice zachodzą na siebie), landmarki, szczegółowe budynki, trasy i nocne zamknięcia.
+- Właściwy plan produkcyjny w rzucie i przekroju (dzielnice zachodzą na siebie), landmarki, szczegółowe budynki, trasy i nocne zamknięcia. Mapa v0.3 to schemat relacji: zweryfikować granicę ruin, obejście wschodnie, cmentarz oraz powierzchnię historycznego miasta.
+- Dawna nazwa, skala i data katastrofy Upadłej Dzielnicy, świadkowie, szczegółowy dostęp, landmarki, groza i zadania; bez rozstrzygania przyczyny. Projekt cmentarza i pochówków.
 - Konkretne postacie władz, rody, przewoźnicy, rybacy, kapłani, NPC, relacje i zadania.
 - Rozstrzygnięcie wyłącznie projektowych zasad ekspansji i konstrukcji, bez wyjaśniania natury puszczy ani Imperium.
 - Status odrębności miasta względem ogólnych reguł Biblii o grodach i instytucjach; nie zmieniamy zatwierdzonego barteru, tajemnic ani trasy kampanii bez decyzji autora.
@@ -169,3 +213,5 @@ Normalność jest głównym motywem. Większość działań ma sens: ludzie jedz
 ## 14. Changelog
 
 - v0.2 — utrwalono korekty autora: nieregularny obrys, górski masyw, zabudowa pionowa i wykuta w skale, osada na palach, najstarsze fundamenty Imperium, brak zaplecza rolniczego. Zaktualizowano skalę, siedem dzielnic, dostęp, władzę, logistykę, gospodarkę, obronę, historię, art i ryzyka produkcyjne. Przywrócono zgodność pieniądza z zatwierdzonym barterem wschodu.
+
+- v0.3 — dodano zaakceptowaną Upadłą Dzielnicę, odrębny cmentarz, motyw klęski wobec puszczy i chciwości wzorowany na Morii, inspirację nadreńską; uaktualniono mapę, dostęp, dzielnice, chronologię, obronę i otwarte decyzje. Zachowano 2700 mieszkańców czynnego miasta, siedem czynnych dzielnic, barter i nierozstrzygniętą tajemnicę.
