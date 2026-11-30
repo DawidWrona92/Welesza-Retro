@@ -1,5 +1,5 @@
 # Ostatnie Miasto — dokument projektowy WiP
-**Wersja 0.4 | 30.11.2026 | Status: WiP, do iteracji z autorem.**
+**Wersja 0.5 | 30.11.2026 | Status: WiP, do iteracji z autorem.**
 
 Dokument rozwija [Biblię świata I](swiat.md#międzyświat--centralny-motyw-horroru-wschodniego-decyzja-autora-doprecyzowanie-05112026) i [Biblię świata II](welesza.md#ostatnie-miasto-na-wschodzie--pozory-normalności-pośród-majaku-decyzja-autora-05112026). Nie zastępuje Biblii, nie zmienia kanonu dema. Nazwa własna miasta nadal nieustalona; nazwy dzielnic robocze.
 
@@ -19,7 +19,7 @@ Dokument rozwija [Biblię świata I](swiat.md#międzyświat--centralny-motyw-hor
 - Inspiracja funkcjonalna: pogranicze nad Renem w epoce Augusta i wypraw Germanika, zamiast Amazonii jako głównego wzorca funkcjonowania miasta. Amazonia pozostaje drugorzędną analogią genezy obozowiska, zapisaną w Biblii.
 - Miasto posiada Upadłą Dzielnicę: spalone i zniszczone ruiny jednej z większych dzielnic wschodnich, która rozwijała się w okresie największego rozkwitu. Najstarsi mieszkańcy pamiętają tragedię, ale nie chcą o niej opowiadać.
 - Sprzeczne opowieści: mgła zabrała mieszkańców; mieszkańcy jednej nocy oszaleli i pomordowali siebie oraz bliskich. Nikt nie zna pewnej przyczyny. Motyw Morii (zbyt chciwe poszukiwanie pozostałości Imperium, naruszenie czegoś, czego nie należało ruszać) jest kluczowym kierunkiem dramaturgicznym i miejską legendą, nie ujawnionym wyjaśnieniem kosmologii. „Puszcza wygrała bitwę z miastem” — autorski motyw klęski ekspansji.
-- Cmentarz stanowi osobną, bardzo mroczną lokację. Nie jest zamiennikiem Upadłej Dzielnicy.
+- Dwa bardzo mroczne cmentarze, oba wewnątrz czynnych murów miasta: większy dla pospólstwa i mniejszy dla uprzywilejowanych. Każdy ma osobny mur i kontrolowane wejście — „na wszelki wypadek”. Decyzja autora v0.5 zastępuje wcześniejszą propozycję jednej nekropolii na wschodniej półce. Nie są zamiennikiem Upadłej Dzielnicy.
 
 **[PROPOZYCJE WiP]** Wszystkie pozostałe liczby, wymiary, nazwy robocze, władza, zasady dostępu, organizacja pracy, szczegółowe rozmieszczenie i sceny są propozycjami. Nie ustanawiają nowych faktów kosmologicznych.
 
@@ -29,13 +29,13 @@ Miasto zajmuje nieregularny, podłużny pas skalistej terasy nad rzeką u podnó
 
 Miasto ma kształt ściśniętego, poszarpanego klina/pasa, z długą osią zachód–wschód. Żadnej regularnej siatki ani kolistego obwodu. Z północy nie da się rozbudować ulic na płasko; z południa brakuje lądu, na wschodzie i zachodzie puszcza. Nie potwierdzamy magicznej przyczyny nieudanych ekspansji: mieszkańcy przywołują błoto, korzenie, osuwiska, zwierzęta, zniknięcia, strach i różne wierzenia. W lesie można polować, zbierać i podróżować, lecz nie zakładać trwałego nowego pasa zabudowy ani pól. Zakaz nie oznacza niewidzialnej ściany gameplayowej.
 
-Schemat orientacyjny (nie mapa produkcyjna); [mapa urbanistyczna v0.4 — SVG](ostatnie-miasto-mapa.svg), plik uzupełniający projektu:
+Schemat orientacyjny (nie mapa produkcyjna); [mapa urbanistyczna v0.5 — SVG](ostatnie-miasto-mapa.svg), plik uzupełniający projektu:
 ```text
                                PÓŁNOC: MASYW
-         wykute izby / schody / wiszące domy    [Cmentarz na półce]
-                 [Górne Miasto / fundamenty Imperium]       |
+         wykute izby / schody / wiszące domy
+                 [Górne Miasto / fundamenty Imperium / C. rodowy]
                        |                               [UPADŁA]
-ZACHÓD → [brama][Przedbramie][Stare][Targ][Dolne] [mur] [DZIELNICA]
+ZACHÓD → [brama][Przedbramie][Stare][Targ][Dolne / C. wspólny] [mur] [DZIELNICA]
                               |              \        [ruiny dawnej bramy]
                               |               [Próg Wschodu] → brama → WSCHÓD
                        [Nadbrzeże / składy] ------ obejście
@@ -43,16 +43,16 @@ ZACHÓD → [brama][Przedbramie][Stare][Targ][Dolne] [mur] [DZIELNICA]
 ~~~~~~~~~~~~~~~~~~~~~~~~~~ RZEKA ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
                                POŁUDNIE
 ```
-Układ WiP: Upadła Dzielnica zajmuje historyczny wschodni klin wewnątrz dawnego obwodu. Obecny mur odcina główne wejścia do ruin. Próg Wschodu to czynny, strzeżony korytarz na południowej krawędzi dawnych kwartałów, z nową bramą na obejściu; dzięki temu normalne wyprawy nie wymagają każdorazowego przechodzenia przez ruiny. Dawna brama może nadal stać w ruinach. Cmentarz proponuje się na osobnej, ciasnej skalnej półce nad wschodnią częścią miasta, dostępnej od żywej zabudowy bez obowiązkowego wejścia w Upadłą Dzielnicę. Nie rozbudowujemy go w puszczę. Położenie cmentarza i przebieg obejścia do zatwierdzenia.
+Układ WiP: Upadła Dzielnica zajmuje historyczny wschodni klin wewnątrz dawnego obwodu. Obecny mur odcina główne wejścia do ruin. Próg Wschodu to czynny, strzeżony korytarz na południowej krawędzi dawnych kwartałów, z nową bramą na obejściu; dzięki temu normalne wyprawy nie wymagają każdorazowego przechodzenia przez ruiny. Dawna brama może nadal stać w ruinach. Oba cmentarze leżą w czynnej części miasta, każdy w obrębie własnego muru: wspólny w Dolnym Mieście, rodowy na tarasie Górnego Miasta. Nie zajmujemy wschodniej półki ani puszczy. Konkretne położenia wewnętrzne i przebieg obejścia pozostają propozycjami WiP.
 Zachodnie i wschodnie bramy są wąskimi gardłami, nie rozległymi placami. Wczesne mury przecinają wnętrze późniejszego miasta, nowsze umocnienia wykorzystują urwiska. Zewnętrzny obrys jest nieciągły tam, gdzie masyw i rzeka realnie ograniczają dostęp; wodę kontroluje straż.
 
-### 1A. Mapa urbanistyczna v0.4 — priorytet projektu
+### 1A. Mapa urbanistyczna v0.5 — priorytet projektu
 
-[Plan urbanistyczny 01 (SVG)](ostatnie-miasto-mapa.svg) jest aktualnym roboczym rzutem odniesienia. Narysowany proceduralnie w wektorach, bez generatora obrazów. Układ ma lokalną siatkę 100 m, północ u góry i podziałkę; nie ustala globalnych współrzędnych świata. Pionowy przekrój na arkuszu jest jakościowy, nie w skali. Dzielnice i obrysy zostały rozrysowane jako nieregularne wielokąty, zabudowa jako schematyczne zespoły budynków, a ulice jako osie komunikacji. Rysunek nie jest jeszcze planem wszystkich parcel, wnętrz ani siatką nawigacji.
+[Plan urbanistyczny 02 (SVG)](ostatnie-miasto-mapa.svg) jest aktualnym roboczym rzutem odniesienia. Narysowany proceduralnie w wektorach, bez generatora obrazów. Układ ma lokalną siatkę 100 m, północ u góry i podziałkę; nie ustala globalnych współrzędnych świata. Pionowy przekrój na arkuszu jest jakościowy, nie w skali. Dzielnice i obrysy zostały rozrysowane jako nieregularne wielokąty, zabudowa jako schematyczne zespoły budynków, a ulice jako osie komunikacji. Rysunek nie jest jeszcze planem wszystkich parcel, wnętrz ani siatką nawigacji.
 
-**Bilans rzutu v0.4 (wartości geometryczne w lokalnej skali):** czynne dzielnice ok. 9,80 ha; Upadła Dzielnica ok. 2,58 ha; cmentarz ok. 0,32 ha. Zatem ok. 12,70 ha dla dziewięciu lądowych stref łącznie, bez dodatkowych domów na skalnych półkach i rzutu pomostów. Zachowujemy 2700 mieszkańców czynnego miasta; liczba mieszkańców i docelowa gęstość do sprawdzenia na greyboxie. Wschodni historyczny obwód wystaje poza dzisiejszy czynny obszar. Obrysy i wysokości nie są zatwierdzonymi danymi produkcyjnymi.
+**Bilans rzutu v0.5 (wartości geometryczne w lokalnej skali):** czynny obwód ok. 9,80 ha, w tym 0,296 ha cmentarza wspólnego i 0,084 ha rodowego; pozostały obszar siedmiu dzielnic ok. 9,42 ha netto. Upadła Dzielnica ok. 2,58 ha. Razem ok. 12,38 ha lądowego obrysu historycznego, bez dodatkowych domów na skalnych półkach i rzutu pomostów. Cmentarze są enklawami w granicach dzielnic, nie doliczamy ich podwójnie. Zachowujemy 2700 mieszkańców czynnego miasta; liczba mieszkańców i docelowa gęstość do sprawdzenia na greyboxie. Wschodni historyczny obwód wystaje poza dzisiejszy czynny obszar. Obrysy i wysokości nie są zatwierdzonymi danymi produkcyjnymi.
 
-**Odczyt urbanistyki:** zachodnia brama i przedbramie stanowią wąskie gardło dostaw; Stare Obozowisko rozchodzi się po dawnych ścieżkach; targ łączy dwa poziomy ulic; Dolne Miasto zagęszcza zabudowę w centrum; Górne Miasto ma własną bramę, fundamenty, źródło, radę i chram; wyższe domy skalne mają odrębne schody od Starego Obozowiska; Nadbrzeże łączy przeładunek z pomostami rybaków. Próg Wschodu prowadzi czynny trakt po południowej krawędzi ruin. Wtórny mur odcina starą drogę, dawna brama pozostaje w historycznym obwodzie. Cmentarz ma proponowane dojście po skalnej galerii, poza ruinami, bez konieczności pokonywania bramy Upadłej Dzielnicy.
+**Odczyt urbanistyki:** zachodnia brama i przedbramie stanowią wąskie gardło dostaw; Stare Obozowisko rozchodzi się po dawnych ścieżkach; targ łączy dwa poziomy ulic; Dolne Miasto zagęszcza zabudowę w centrum; Górne Miasto ma własną bramę, fundamenty, źródło, radę i chram; wyższe domy skalne mają odrębne schody od Starego Obozowiska; Nadbrzeże łączy przeładunek z pomostami rybaków. Próg Wschodu prowadzi czynny trakt po południowej krawędzi ruin. Wtórny mur odcina starą drogę, dawna brama pozostaje w historycznym obwodzie. Cmentarz wspólny ma dojście od głównego Traktu w Dolnym Mieście; rodowy od ulicy na tarasie elity. Oba posiadają własne mury i bramy. Nie wchodzimy w ruiny, by dokonać pochówku.
 
 | Kod bramy | Funkcja i stan WiP |
 |---|---|
@@ -62,6 +62,8 @@ Zachodnie i wschodnie bramy są wąskimi gardłami, nie rozległymi placami. Wcz
 | GW | Czynna Brama Wschodnia — wyprawy przez obejście |
 | GU | Wejście do Upadłej Dzielnicy — kontrolowane, nie stały publiczny trakt |
 | GD | Dawna Brama Wschodnia — ruina, historyczny trakt odcięty |
+| GC | Brama cmentarza wspólnego — kontrola obyczajowa i zamknięcie nocne (WiP) |
+| GE | Brama cmentarza rodowego — kontrola opiekuna i prawa pochówku (WiP) |
 
 **Punkty orientacyjne na mapie (robocze identyfikatory, nie nazwy własne ani zatwierdzone questy):**
 
@@ -75,9 +77,10 @@ Zachodnie i wschodnie bramy są wąskimi gardłami, nie rozległymi placami. Wcz
 | 6. Nadbrzeże | F1 przystań przeładunkowa; F2 wędzarnie; F3 warsztat łodzi; F4 skład soli i żywności; F5 osada na palach |
 | 7. Próg Wschodu | G1 koszary i posterunek; G2 chram wypraw; G3 lazaret |
 | 8. Upadła Dzielnica | H1 spalony plac wypraw; H2 dom przewodników; H3 osmalony chram; H4 zawalony skład; H5 martwa studnia; H6 zasypane zejście |
-| 9. Cmentarz | I1 kostnica/dom opiekuna; I2 nisze pochówków |
+| 9. Cmentarz wspólny | I1 kostnica; I2 wspólne groby/nisze |
+| 10. Cmentarz rodowy | J1 chram pogrzebowy; J2 grobowce rodowe |
 
-**Następna iteracja mapy:** (a) rozrysować konkretne pierzeje i przejścia pod budynkami, osobne warstwy wysokości z punktami wejścia; (b) sprawdzić, czy każda czynna dzielnica ma przejścia alternatywne bez omijania kontroli; (c) rozdzielić dojścia publiczne, służbowe i prywatne, zwłaszcza na tarasach; (d) dopracować pomosty i osadę na palach, nośność, wysoką wodę, dostawy i ewakuację; (e) zweryfikować funkcjonalne obrysy landmarków i szerokości ulic pod kamerę izometryczną. Rzut ma 331 zwykłych symboli zabudowy czynnych dzielnic (196 głównych i 135 uzupełniających), dodatkowe wyróżnione landmarki, domy skalne i wodne oraz 69 zwykłych symboli ruin (54 główne i 15 uzupełniających); symbol może oznaczać zespół kilku budynków, nie finalną liczbę domów. Brak przypisania wysokości i geometrii wnętrz do każdego obrysu.
+**Następna iteracja mapy:** (a) rozrysować konkretne pierzeje i przejścia pod budynkami, osobne warstwy wysokości z punktami wejścia; (b) sprawdzić, czy każda czynna dzielnica ma przejścia alternatywne bez omijania kontroli; (c) rozdzielić dojścia publiczne, służbowe i prywatne, zwłaszcza na tarasach; (d) dopracować pomosty i osadę na palach, nośność, wysoką wodę, dostawy i ewakuację; (e) zweryfikować funkcjonalne obrysy landmarków i szerokości ulic pod kamerę izometryczną. Rzut ma 294 zwykłe symbole zabudowy czynnych dzielnic (175 głównych i 119 uzupełniających po usunięciu 37 kolidujących obrysów w v0.5), dodatkowe wyróżnione landmarki, domy skalne i wodne oraz 69 zwykłych symboli ruin (54 główne i 15 uzupełniających); symbol może oznaczać zespół kilku budynków, nie finalną liczbę domów. Brak przypisania wysokości i geometrii wnętrz do każdego obrysu.
 
 ## 2. Skala i przekrój pionowy
 
@@ -86,7 +89,7 @@ Zachodnie i wschodnie bramy są wąskimi gardłami, nie rozległymi placami. Wcz
 | Stali mieszkańcy | 2700 (przedział do testów 2400–3000; wcześniej 3500) |
 | Przyjezdni w sezonie | 200–400 |
 | Obrys maksymalny lądowy | ok. 600 × 220–280 m, nieregularny; roboczo dla czynnego miasta, historyczny obwód z ruinami do rozrysowania |
-| Lądowy rzut czynnej zabudowy wraz z ulicami | ok. 9,80 ha w mapie v0.4 (wcześniej 10–13 ha); dodatkowo ruiny 2,58 ha, cmentarz 0,32 ha; dalsza weryfikacja |
+| Lądowy rzut czynnego miasta wraz z ulicami | ok. 9,80 ha brutto w mapie v0.5, w tym oba cmentarze ok. 0,38 ha; netto pozostałe czynne dzielnice ok. 9,42 ha; dodatkowo ruiny 2,58 ha |
 | Pomosty i zabudowa nad wodą | ok. 1–2 ha w rzucie; nie cała szerokość rzeki |
 | Różnica wysokości między wodą i dzielnicą elity | 25–45 m |
 | Najwyższe dostępne gniazda mieszkalne | 60–80 m ponad rzeką; masyw wznosi się znacznie wyżej |
@@ -107,7 +110,7 @@ Główna świątynia i siedziba rady stoją na najstabilniejszym tarasie; elita 
 
 ## 4. Dzielnice i zarządzanie lokalne
 
-Siedem czynnych dzielnic funkcjonalnych, jedna martwa dzielnica historyczna oraz odrębna strefa cmentarza (nie dzielnica administracyjna). Granice mogą się pokrywać w pionie. Liczby czynnych dzielnic sumują się do 2700 i są robocze.
+Siedem czynnych dzielnic funkcjonalnych, jedna martwa dzielnica historyczna oraz dwa wewnętrzne cmentarze (enklawy, nie osobne dzielnice administracyjne). Granice mogą się pokrywać w pionie. Liczby czynnych dzielnic sumują się do 2700 i są robocze.
 
 | Dzielnica | Stali mieszkańcy | Funkcja i układ | Oficjalny zarząd / faktyczne wpływy | Dostęp |
 |---|---:|---|---|---|
@@ -119,7 +122,8 @@ Siedem czynnych dzielnic funkcjonalnych, jedna martwa dzielnica historyczna oraz
 | Nadbrzeże i Osada na Palach | 340 | Mała osada rybacka (ok. 120 z 340), pomosty, łodzie, składy, wędzarnie, sieci, warsztaty napraw; bez wielkiego portu morskiego | Starszy nadrzeczny / rybacy, przewoźnicy i właściciele składów | Otwarte za dnia; pomosty robocze i składy kontrolowane |
 | Próg Wschodu | 160 | Strażnica, koszary, składy wyprawowe, lazaret, chram, ostatnia brama | Dowódca wschodni / straż, przewodnicy i kapłani | Ulica otwarta, przedbramie wschodnie ograniczone |
 | Upadła Dzielnica | 0 stałych, legalnych mieszkańców | Dawna dzielnica ekspedycyjno-handlowa; pożar, ruiny, ocalałe wnętrza, stara droga i dawna brama | Formalnie straż wschodnia / brak czynnego zarządu, tabu i nielegalne wyprawy | Pół-zakazana, kontrolowana, nie całkowicie niedostępna |
-| Cmentarz (strefa) | 0 | Ciasna nekropolia na skalnej półce (WiP), obrzędy i pamięć | Opiekun pochówków i świątynie (WiP) | Kontrolowany obyczajem; godziny i zasady do ustalenia |
+| Cmentarz wspólny (enklawa Dolnego Miasta) | 0 | Większy, ok. 2959 m²; ciasna nekropolia dla zwykłych mieszkańców, osobny mur | Opiekun pochówków i świątynie (WiP) | Publiczny w wyznaczonych porach (WiP) |
+| Cmentarz rodowy (enklawa Górnego Miasta) | 0 | Mniejszy, ok. 838 m²; kamienne grobowce, nisze rodowe, osobny mur | Rody uprzywilejowane i opiekun świątyni (WiP) | Wstęp za zgodą, obrzędy rodzinne (WiP) |
 | **Razem** | **2700** | | | |
 
 Półki ponad Górnym Miastem to podobszar górnej zabudowy i Dolnego Miasta, nie osobna dzielnica administracyjna. Domy w skale obejmują wykorzystane naturalne wnęki, ręcznie pogłębione izby i przybudówki na zastrzałach. Dostęp częściowo po drabinach, schodach wykutych w kamieniu i drewnianych galeriach. Najwyższe gniazda nie są symbolem bogactwa, lecz dowodem, że brakuje miejsca. Posiadacz trwałej platformy ma większą wartość niż właściciel domu wiszącego nad przepaścią.
@@ -148,13 +152,21 @@ To ruiny miasta, które nadal trwa obok nich. Nie slumsy ani odległa, przypadko
 
 Dawna nazwa dzielnicy otwarta (Wschodni Targ, Nowy Trakt, Brama Wypraw — wyłącznie kandydaci opisowi). „Upadła Dzielnica” pozostaje nazwą roboczą i może funkcjonować jako obecne potoczne miano.
 
-### 4B. Cmentarz — osobny rodzaj grozy
+### 4B. Dwa cmentarze — śmierć za własnym murem
 
-Autorska decyzja: bardzo mroczne miejsce. WiP: zwarta, stara nekropolia na skalnej półce nad wschodnią częścią miasta, z zachowanym przejściem z czynnego miasta. Bez rozległych pól grobów w puszczy; tarasy, ciasne groby, nisze w skale, mała kostnica i miejsce obrzędów, kolejne warstwy pochówków oraz opieka nad pamięcią. Ostateczny obrządek, położenie, rozmiar i liczba grobów pozostają otwarte. Groza śmierci, żałoby i pamięci, nie powtórzenie spalonych ruin. Nie potwierdzamy, że cmentarz jest źródłem międzyświata. Działa jako odrębna strefa z własnym landmarkiem, a nie dziewiąta zamieszkana dzielnica.
+**Decyzja autora:** dwa cmentarze w obrębie czynnych murów, większy dla pospólstwa i mniejszy dla „lepszych”, każdy dodatkowo odgrodzony własnym murem „na wszelki wypadek”. Oba bardzo mroczne. Wycofano dawny pomysł nekropolii na wschodniej półce.
+
+**Cmentarz wspólny (9, GC):** roboczo w Dolnym Mieście, ok. 2959 m², wejście od czynnej ulicy, kostnica, ciasne rzędy zwykłych grobów, skromne znaki, nisze i możliwość ponownego używania miejsca po określonym obrzędzie (do decyzji). Gęstość grobów kontrastuje z równie ciasnym miastem żywych. Mury i zamykana brama; proponowane godziny otwarcia w dzień, nocą tylko opiekun i straż za zgodą.
+
+**Cmentarz rodowy (10, GE):** roboczo na stabilnym tarasie Górnego Miasta, ok. 838 m², wejście z ulicy elity. Mniejszy, ale znacznie więcej przestrzeni na pochówek, kamienne nagrobki, grobowce i nisze rodzinne, niewielki chram. Własny mur niezależny od bramy dzielnicy. Wstęp za zgodą opiekuna lub rodziny. Bogactwo daje przywilej przestrzeni także po śmierci, nie pewność ochrony przed grozą.
+
+**„Na wszelki wypadek”:** własne mury zamykają obszar pochówków od strony miasta, nie tylko odgradzają świętą ziemię od ulic. Nie rozstrzygamy, czy ich funkcja jest rytualna, praktyczna, wynika z lęku, dawnych doświadczeń czy obawy przed tym, co może się wydarzyć. Nie potwierdzamy, że umarli wstają, że mury działają lub że groza wywodzi się z cmentarzy. Proponowane detale: grube wrota, strażnik zamykający je o zmierzchu, lampy przy wejściu, zwyczaj pozostawiania pochówków przed zachodem słońca. Atmosfera żałoby i pamięci, nie powtórzenie ruin. Wspólny motyw: nawet zmarli nie są poza podziałem społecznym ani poza miejską potrzebą obrony.
+
+**Logistyka WiP:** nie dodajemy pól grobów ani cmentarza w puszczy. Konieczne rozpoznanie skały, odpływu i izolacji od ujęć wody oraz wielopokoleniowej pojemności. Nisze, wtórne pochówki i kostnica są propozycjami, nie zatwierdzonym obrządkiem. Symbole grobów na mapie nie są ich pełną liczbą. Położenie i konkretne wymiary obu stref, prawa pochówku oraz praktyki rytualne do dalszej iteracji.
 
 ## 5. Komunikacja i dostęp gracza
 
-- Jedna czytelna oś Traktu od zachodniej bramy przez targ do czynnej wschodniej bramy; niekoniecznie prosta. Dawny prostszy przebieg przecina Upadłą Dzielnicę i jest odcięty; czynne obejście przez Próg Wschodu nie wymaga eksploracji ruin. Cmentarz ma osobne kontrolowane dojście od żywej zabudowy. Alternatywy: nadbrzeżne pomosty, schody, przejścia pod budynkami, galerie, kładki ponad ulicami. Co najmniej dwie drogi do ważnych publicznych punktów, o ile nie jest to celowo kontrolowana brama.
+- Jedna czytelna oś Traktu od zachodniej bramy przez targ do czynnej wschodniej bramy; niekoniecznie prosta. Dawny prostszy przebieg przecina Upadłą Dzielnicę i jest odcięty; czynne obejście przez Próg Wschodu nie wymaga eksploracji ruin. Oba cmentarze mają niezależne, kontrolowane wejścia od żywej zabudowy (GC i GE), nie są skrótami przez miasto. Alternatywy: nadbrzeżne pomosty, schody, przejścia pod budynkami, galerie, kładki ponad ulicami. Co najmniej dwie drogi do ważnych publicznych punktów, o ile nie jest to celowo kontrolowana brama.
 - Brama Górnego Miasta jak funkcjonalny odpowiednik Górnego Miasta w Gothicu II. Dostęp przez zaproszenie, zaufanie kupca, służbę straży, świątynię, uznanie wspólnoty lub nielegalne przejście. Bez przymusu wyboru jednej frakcji. Strefa bogaczy nie obejmuje wszystkich wyższych półek.
 - Zachodnia kontrola: przybysz przedstawia cel, towar, porę przyjazdu. Nocą brama zamykana; spóźnieni nocują w wydzielonej strefie bramnej, nie na otwartym leśnym przedpolu.
 - Wschodnia kontrola: straż sprawdza przygotowanie wypraw, świadectwa i powroty. Znaki, tabliczki i ustna ewidencja; nie ustanawiamy biurokracji państwowej ani magicznej kontroli. Wyjście uzasadnione fabularnie; nie założenie obowiązkowej trasy bohatera.
@@ -192,7 +204,7 @@ Roboczy test spójności logistycznej: przy 2700 mieszkańcach i średnio 2200 k
 - Transport pionowy: wciągarki linowe, kosze i kołowroty dla ładunków, nie obowiązkowe windy pasażerskie; rampy towarowe tam, gdzie możliwe. Drewniane schody zakotwione w skale, galerie podparte zastrzałami i przyziemia z trwałego kamienia. Każdy zwis ma czytelną konstrukcję nośną, nie budynek unoszący się w powietrzu.
 - Pożar: szczególne zagrożenie gęstej drewnianej zabudowy. Wspólne paleniska, dyżury, zbiorniki, narzędzia, krótkie przerwy ogniowe wymuszone przy schodach i placach, osobne składy łatwopalne. Gęstość nie oznacza braku dróg ewakuacji.
 - Odpady: wyznaczone punkty gromadzenia, wykorzystanie popiołu i resztek, wywóz nieczystości z dala od ujęć, żadnych wielkich wysypisk w puszczy. Dym, wilgoć, hałas i przecieki jako konsekwencje zagęszczenia.
-- Pochówki: odrębny, bardzo mroczny cmentarz (decyzja autora), bez rozległego cmentarza za miastem. Proponowana nekropolia na półce, nisze i kostnica zgodnie z §4B; obrządek do ustalenia, nie potwierdzamy związku pochówków z anomaliami.
+- Pochówki: dwa mroczne, wewnętrzne cmentarze z własnymi murami (decyzja autora); większy wspólny i mniejszy rodowy zgodnie z §4B. Nisze, kostnica i wtórne użytkowanie miejsca do decyzji. Ujęcia wody i spływ z nekropolii do weryfikacji. Nie potwierdzamy związku pochówków z anomaliami.
 
 ## 9. Straż, fortyfikacje i religia
 
@@ -237,8 +249,8 @@ Normalność jest głównym motywem. Większość działań ma sens: ludzie jedz
 
 - Nazwa własna, nazwa masywu i rzeki, dokładny region, położenie względem Starego Serca i Niemiru.
 - Akceptacja skali, wysokości i ustroju; weryfikacja bilansu dostaw oraz żeglowności; przepustowość schodów i sezonowych szlaków.
-- Właściwy plan produkcyjny w rzucie i przekroju (dzielnice zachodzą na siebie), landmarki, szczegółowe budynki, trasy i nocne zamknięcia. Mapa v0.4 to uszczegółowiony plan koncepcyjny: zweryfikować granicę ruin, obejście wschodnie, cmentarz oraz powierzchnię historycznego miasta.
-- Dawna nazwa, skala i data katastrofy Upadłej Dzielnicy, świadkowie, szczegółowy dostęp, landmarki, groza i zadania; bez rozstrzygania przyczyny. Projekt cmentarza i pochówków.
+- Właściwy plan produkcyjny w rzucie i przekroju (dzielnice zachodzą na siebie), landmarki, szczegółowe budynki, trasy i nocne zamknięcia. Mapa v0.5 to uszczegółowiony plan koncepcyjny: zweryfikować granicę ruin, obejście wschodnie, obie nekropolie oraz powierzchnię historycznego miasta.
+- Dawna nazwa, skala i data katastrofy Upadłej Dzielnicy, świadkowie, szczegółowy dostęp, landmarki, groza i zadania; bez rozstrzygania przyczyny. Projekt obu cmentarzy, pojemność i pochówki.
 - Konkretne postacie władz, rody, przewoźnicy, rybacy, kapłani, NPC, relacje i zadania.
 - Rozstrzygnięcie wyłącznie projektowych zasad ekspansji i konstrukcji, bez wyjaśniania natury puszczy ani Imperium.
 - Status odrębności miasta względem ogólnych reguł Biblii o grodach i instytucjach; nie zmieniamy zatwierdzonego barteru, tajemnic ani trasy kampanii bez decyzji autora.
@@ -250,3 +262,5 @@ Normalność jest głównym motywem. Większość działań ma sens: ludzie jedz
 - v0.3 — dodano zaakceptowaną Upadłą Dzielnicę, odrębny cmentarz, motyw klęski wobec puszczy i chciwości wzorowany na Morii, inspirację nadreńską; uaktualniono mapę, dostęp, dzielnice, chronologię, obronę i otwarte decyzje. Zachowano 2700 mieszkańców czynnego miasta, siedem czynnych dzielnic, barter i nierozstrzygniętą tajemnicę.
 
 - v0.4 — priorytet mapy: proceduralny SVG z siatką metryczną, nieregularnymi obrysami, ulicami, schodami, historyczną i czynną osią Traktu, murem, 6 bramami, 31 punktami orientacyjnymi, schematyczną zabudową, pomostami i przekrojem N–S. Dodano bilans powierzchni i identyfikatory punktów; nie zmieniono decyzji autora ani liczby mieszkańców. Plan nadal WiP.
+
+- v0.5 — decyzja autora: dwa cmentarze w obrębie czynnych murów, osobno ogrodzone, większy wspólny i mniejszy rodowy. Usunięto zewnętrzną wschodnią nekropolię; zmieniono SVG, dołożono 2 bramy GC/GE i 2 punkty orientacyjne (łącznie 8 bram/punktów kontroli i 33 landmarki), przebudowano lokalne ulice, przeniesiono kuźnie D1 i rezydencję E5 oraz usunięto 37 schematycznych obrysów zabudowy. Powierzchnie cmentarzy wliczone w czynny obwód; zachowano 2700 mieszkańców i siedem czynnych dzielnic. Zmiany lokalizacji i rozmiarów są WiP.
