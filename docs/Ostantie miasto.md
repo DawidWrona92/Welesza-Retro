@@ -1,5 +1,5 @@
 # Ostatnie Miasto — dokument projektowy WiP
-**Wersja 0.6 | 30.11.2026 | Status: WiP, do iteracji z autorem.**
+**Wersja 0.7 | 30.11.2026 | Status: WiP, do iteracji z autorem.**
 
 Dokument rozwija [Biblię świata I](swiat.md#międzyświat--centralny-motyw-horroru-wschodniego-decyzja-autora-doprecyzowanie-05112026) i [Biblię świata II](welesza.md#ostatnie-miasto-na-wschodzie--pozory-normalności-pośród-majaku-decyzja-autora-05112026). Nie zastępuje Biblii, nie zmienia kanonu dema. Nazwa własna miasta nadal nieustalona; nazwy dzielnic robocze.
 
@@ -48,7 +48,7 @@ Zachodnie i wschodnie bramy są wąskimi gardłami, nie rozległymi placami. Wcz
 
 ### 1A. Mapa urbanistyczna v0.6 — priorytet projektu
 
-[Plan urbanistyczny 03 (SVG)](ostatnie-miasto-mapa.svg) jest aktualnym roboczym rzutem odniesienia. Narysowany proceduralnie w wektorach, bez generatora obrazów. Układ ma lokalną siatkę 100 m, północ u góry i podziałkę; nie ustala globalnych współrzędnych świata. Pionowy przekrój na arkuszu jest jakościowy, nie w skali. Dzielnice i obrysy zostały rozrysowane jako nieregularne wielokąty, zabudowa jako schematyczne zespoły budynków, a ulice jako osie komunikacji. Rysunek nie jest jeszcze planem wszystkich parcel, wnętrz ani siatką nawigacji.
+[Plan urbanistyczny 03 (SVG)](ostatnie-miasto-mapa.svg) jest aktualnym roboczym rzutem odniesienia XY. [Mapa wysokościowa v0.7 — pięć poziomów (SVG)](ostatnie-miasto-poziomy.svg) rozwija go bez zmiany jego geometrii. Narysowany proceduralnie w wektorach, bez generatora obrazów. Układ ma lokalną siatkę 100 m, północ u góry i podziałkę; nie ustala globalnych współrzędnych świata. Pionowy przekrój na arkuszu jest jakościowy, nie w skali. Dzielnice i obrysy zostały rozrysowane jako nieregularne wielokąty, zabudowa jako schematyczne zespoły budynków, a ulice jako osie komunikacji. Rysunek nie jest jeszcze planem wszystkich parcel, wnętrz ani siatką nawigacji.
 
 **Bilans rzutu v0.5 (wartości geometryczne w lokalnej skali):** lądowe strefy czynnego miasta ok. 9,80 ha (bez wyżej położonej zabudowy skalnej), w tym 0,296 ha cmentarza wspólnego i 0,084 ha rodowego; pozostały obszar siedmiu dzielnic ok. 9,42 ha netto. Upadła Dzielnica ok. 2,58 ha. Razem ok. 12,38 ha rozrysowanych lądowych stref historycznego miasta, bez dodatkowych domów na skalnych półkach i rzutu pomostów. Cmentarze są enklawami w granicach dzielnic, nie doliczamy ich podwójnie. Zachowujemy 2700 mieszkańców czynnego miasta; liczba mieszkańców i docelowa gęstość do sprawdzenia na greyboxie. Wschodni historyczny obwód wystaje poza dzisiejszy czynny obszar. Obrysy i wysokości nie są zatwierdzonymi danymi produkcyjnymi.
 
@@ -103,7 +103,43 @@ Czynny system zamyka się przez M01 + M04 + B01 + B02. Dawny obwód korzysta z z
 | 9. Cmentarz wspólny | I1 kostnica; I2 wspólne groby/nisze |
 | 10. Cmentarz rodowy | J1 chram pogrzebowy; J2 grobowce rodowe |
 
-**Następna iteracja mapy:** (a) rozrysować konkretne pierzeje i przejścia pod budynkami, osobne warstwy wysokości z punktami wejścia; (b) sprawdzić, czy każda czynna dzielnica ma przejścia alternatywne bez omijania kontroli; (c) rozdzielić dojścia publiczne, służbowe i prywatne, zwłaszcza na tarasach; (d) dopracować pomosty i osadę na palach, nośność, wysoką wodę, dostawy i ewakuację; (e) zweryfikować funkcjonalne obrysy landmarków i szerokości ulic pod kamerę izometryczną. Rzut ma 294 zwykłe symbole zabudowy czynnych dzielnic (175 głównych i 119 uzupełniających po usunięciu 37 kolidujących obrysów w v0.5), dodatkowe wyróżnione landmarki, domy skalne i wodne oraz 69 zwykłych symboli ruin (54 główne i 15 uzupełniających); symbol może oznaczać zespół kilku budynków, nie finalną liczbę domów. Brak przypisania wysokości i geometrii wnętrz do każdego obrysu.
+**Następna iteracja mapy:** (a) rozrysować konkretne pierzeje i przejścia pod budynkami, zweryfikować robocze warstwy wysokości z §1C i doprecyzować indywidualne punkty wejścia; (b) sprawdzić, czy każda czynna dzielnica ma przejścia alternatywne bez omijania kontroli; (c) rozdzielić dojścia publiczne, służbowe i prywatne, zwłaszcza na tarasach; (d) dopracować pomosty i osadę na palach, nośność, wysoką wodę, dostawy i ewakuację; (e) zweryfikować funkcjonalne obrysy landmarków i szerokości ulic pod kamerę izometryczną. Rzut ma 294 zwykłe symbole zabudowy czynnych dzielnic (175 głównych i 119 uzupełniających po usunięciu 37 kolidujących obrysów w v0.5), dodatkowe wyróżnione landmarki, domy skalne i wodne oraz 69 zwykłych symboli ruin (54 główne i 15 uzupełniających); symbol może oznaczać zespół kilku budynków, nie finalną liczbę domów. Brak przypisania wysokości i geometrii wnętrz do każdego obrysu.
+
+### 1C. Mapa wysokościowa v0.7 — pięć pasów wysokości i komunikacja 3D
+
+[Otwórz mapę wysokościową (SVG)](ostatnie-miasto-poziomy.svg). Pięć pełnych rzutów w tej samej siatce lokalnej co plan v0.6, dwa dodatkowe przekroje koncepcyjne N–S oraz rejestr łączników. Rysunki wektorowe proceduralne, bez generatora obrazów. Układ XY w metrach; północ u góry; Z = 0 m na przyjętym referencyjnym lustrze rzeki. Poziomy to pasy terenu i ruchu, nie piętra jednego budynku. Granice przedziałów należą do niższego pasma. Wysokości węzłów i rozmieszczenie głównych wejść są roboczymi wartościami, nie danymi z istniejącego modelu terenu.
+
+| Warstwa | Przedział Z | Charakter | Landmarki |
+|---|---|---|---|
+| L0 | 0–5 m | Pomosty, rybackie domy na palach, łodzie, dojścia do wody; trzy wejścia pod kontrolą Nadbrzeża | F5 |
+| L1 | >5–15 m | Nadbrzeże, niskie warsztaty, przeładunek, składy; rampy towarowe i schody | F1–F4, D1 (roboczo dolne wejście) |
+| L2 | >15–25 m | Wielki Trakt, targ, Stare Obozowisko, Dolne Miasto, cmentarz wspólny, Próg Wschodu, odcięte ruiny | A1–A2, B1–B2, C1–C3, D2–D3, G1–G3, H1–H6, I1–I2 |
+| L3 | >25–45 m | Tarasy Górnego Miasta za M03, rada, chram, cysterny, cmentarz rodowy; osobny publiczny ciąg skalny | E1–E5, J1–J2 |
+| L4 | >45–80 m | Wyższe galerie, wykute izby, domy na zastrzałach, krótkie ślepe dojścia; najwyższe węzły ok. +74 m | Domy skalne, bez nadawania nowych nazw własnych |
+
+**Sieć robocza:** 71 węzłów o przypisanej wysokości Z, 86 logicznych odcinków komunikacji, w tym 13 połączeń między pasmami. Zachowano wszystkie 33 istniejące landmarki i 13 oznaczeń bram/punktów kontroli. Każdy łącznik pionowy ma identyczny kod na obu sąsiednich arkuszach. Linia niebieska przerywana oznacza zmianę wysokości, kółko pełne punkt na obecnym poziomie, kółko puste punkt na drugim poziomie. Pozostałe oznaczenia: kolor warstwy — sieć czynna, złoty — kontrolowana/elita, czerwony — ruiny, blade obrysy — kontekst z planu v0.6, a nie przechodnie powierzchnie.
+
+| ID | Początek (XY; Z) | Koniec (XY; Z) | Różnica Z | Rzut XY | Typ/dostęp |
+|---|---|---|---:|---:|---|
+| V01 | L0 (205,337; 3) | L1 (205,305; 7) | 4 m | 32,0 m | schody, GR |
+| V02 | L0 (394,339; 4) | L1 (387,318; 7) | 3 m | 22,1 m | schody, GR2 |
+| V03 | L0 (429,341; 3) | L1 (429,314; 7) | 4 m | 27,0 m | schody, GR3 |
+| V04 | L1 (183,282; 10) | L2 (181,213; 19) | 9 m | 93,6 m | rampa publiczna |
+| V05 | L1 (260,284; 11) | L2 (220,218; 20) | 9 m | 90,8 m | schody publiczne |
+| V06 | L1 (415,291; 12) | L2 (330,215; 22) | 10 m | 119,2 m | rampa publiczna |
+| V07 | L1 (460,293; 11) | L2 (480,225; 19) | 8 m | 83,5 m | schody publiczne |
+| V08 | L2 (275,195; 24) | L3 (323,175; 29) | 5 m | 57,1 m | schody, GG |
+| V09 | L2 (480,225; 19) | L3 (463,166; 28) | 9 m | 64,7 m | schody, GS |
+| V10 | L2 (210,180; 23) | L3 (198,137; 32) | 9 m | 47,2 m | publiczne schody skalne, poza elitą |
+| V11 | L3 (208,93; 43) | L4 (257,67; 51) | 8 m | 55,9 m | publiczne schody skalne |
+| V12 | L3 (363,1; 86,6; 44) | L4 (350,65; 57) | 13 m | 25,6 m | schody, GP1 |
+| V13 | L3 (494,7; 90,2; 44) | L4 (502,80; 49) | 5 m | 12,5 m | schody, GP2 |
+
+Rzut XY jest długością polilinii poziomej, nie długością biegu schodów ani drogą 3D; spoczniki i podział na biegi nie są jeszcze wyznaczone. Rampy V04/V06 mają średnie nachylenie rzędu 8–10%; należy sprawdzić lokalne nachylenia, promienie zakrętów, możliwość ruchu wozów i przestrzeń manewrową. D3 to wciągarka ładunkowa, nie przejście dla gracza. Schody i galerie V10/V11 tworzą publiczne dojście od Starego Obozowiska do wysokich, biedniejszych domów, bez przechodzenia przez kontrolowaną dzielnicę elity. GP1 i GP2 pozostają zamykanymi połączeniami z elitą. Przejścia przez mury wyłącznie w bramach; wysokość nie może omijać kontroli przypadkowym skrótem. Ruiny i oba cmentarze nie tworzą publicznych przejść na skróty.
+
+**Przekroje:** A–A przez centralne tarasy, miasto i rzekę oraz B–B przez wschodnią strefę ruin i czynnego obejścia pokazują zasadę piętrzenia. Są ilustracyjnymi profilami, nie odczytem istniejącej siatki wysokości terenu. W kolejnym etapie należy zbudować rzeczywistą powierzchnię 3D, przypisać obrysom poziomy wejść, wyznaczyć indywidualne kondygnacje, ściany oporowe, nawisy, wysokości murów, prześwity i nośne podpory. Na mapie przypisanie budynków do warstw jest automatyczne i orientacyjne; zazębiające się budynki, piwnice, piętra i galerie wymagają dokładnego greyboxu.
+
+**Reguły wdrożeniowe WiP:** nie łączyć dwóch ścieżek tylko dlatego, że krzyżują się w rzucie XY; połączenie wymaga wspólnego węzła na tej samej powierzchni Z lub jawnego łącznika. Wykonać osobne warstwy kolizji i nawigacji, sprawdzić dostęp do każdego landmarku, uprawnienia bram, drogi powrotne, szerokości i mijanie NPC, dachy/przesłanianie pięter oraz widoczność w kamerze. Dopracować osobno mapy wnętrz i lokalne arkusze w większej skali. Brak testów w silniku; plan nie jest gotowym navmeshem, pełną mapą geometrii ani zatwierdzonym harmonogramem produkcyjnym.
 
 ## 2. Skala i przekrój pionowy
 
@@ -289,3 +325,5 @@ Normalność jest głównym motywem. Większość działań ma sens: ludzie jedz
 - v0.5 — decyzja autora: dwa cmentarze w obrębie czynnych murów, osobno ogrodzone, większy wspólny i mniejszy rodowy. Usunięto zewnętrzną wschodnią nekropolię; zmieniono SVG, dołożono 2 bramy GC/GE i 2 punkty orientacyjne (łącznie 8 bram/punktów kontroli i 33 landmarki), przebudowano lokalne ulice, przeniesiono kuźnie D1 i rezydencję E5 oraz usunięto 37 schematycznych obrysów zabudowy. Powierzchnie cmentarzy wliczone w czynny obwód; zachowano 2700 mieszkańców i siedem czynnych dzielnic. Zmiany lokalizacji i rozmiarów są WiP.
 
 - v0.6 — na życzenie autora rozdzielono fizyczne mury M01–M06, naturalne granice B01/B02 i umowne granice D. Wprowadzono drugi rzut w tym samym SVG, legendę, kody i przerwy w liniach przy bramach oraz skorygowano położenie i przebieg kilku dojść. 13 oznaczonych bram/punktów kontroli (w tym dawna brama w ruinach), 33 landmarki; bez zmiany powierzchni dzielnic, nekropolii i liczby mieszkańców. Przebieg fortyfikacji i dodatkowe przejścia pozostają WiP.
+
+- v0.7 — osobny proceduralny SVG z pięcioma warstwami L0–L4, 13 łącznikami pionowymi V01–V13, rejestrem końców XY/Z i dwoma schematami przekrojów. Utrzymano bazowy rzut v0.6 i jego fortyfikacje; ustalono robocze wysokości, publiczną drogę na skalne półki i odrębne drogi do elity. Nie zmieniono geografii, dzielnic, populacji ani Biblii. Następny etap: walidacja geometryczna i greybox.
