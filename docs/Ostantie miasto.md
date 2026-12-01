@@ -1,5 +1,5 @@
 # Ostatnie Miasto — dokument projektowy WiP
-**Wersja 0.7.1 | 01.12.2026 | Status: WiP; koncepcja wielopoziomowa zaakceptowana przez autora.**
+**Wersja 0.8 | 01.12.2026 | Status: WiP; koncepcja wielopoziomowa zaakceptowana, szczegółowy atlas do review.**
 
 Dokument rozwija [Biblię świata I](swiat.md#międzyświat--centralny-motyw-horroru-wschodniego-decyzja-autora-doprecyzowanie-05112026) i [Biblię świata II](welesza.md#ostatnie-miasto-na-wschodzie--pozory-normalności-pośród-majaku-decyzja-autora-05112026). Nie zastępuje Biblii, nie zmienia kanonu dema. Nazwa własna miasta nadal nieustalona; nazwy dzielnic robocze.
 
@@ -144,6 +144,12 @@ Rzut XY jest długością polilinii poziomej, nie długością biegu schodów an
 **Przekroje:** A–A przez centralne tarasy, miasto i rzekę oraz B–B przez wschodnią strefę ruin i czynnego obejścia pokazują zasadę piętrzenia. Są ilustracyjnymi profilami, nie odczytem istniejącej siatki wysokości terenu. W kolejnym etapie należy zbudować rzeczywistą powierzchnię 3D, przypisać obrysom poziomy wejść, wyznaczyć indywidualne kondygnacje, ściany oporowe, nawisy, wysokości murów, prześwity i nośne podpory. Na mapie przypisanie budynków do warstw jest automatyczne i orientacyjne; zazębiające się budynki, piwnice, piętra i galerie wymagają dokładnego greyboxu.
 
 **Reguły wdrożeniowe WiP:** nie łączyć dwóch ścieżek tylko dlatego, że krzyżują się w rzucie XY; połączenie wymaga wspólnego węzła na tej samej powierzchni Z lub jawnego łącznika. Wykonać osobne warstwy kolizji i nawigacji, sprawdzić dostęp do każdego landmarku, uprawnienia bram, drogi powrotne, szerokości i mijanie NPC, dachy/przesłanianie pięter oraz widoczność w kamerze. Dopracować osobno mapy wnętrz i lokalne arkusze w większej skali. Brak testów w silniku; plan nie jest gotowym navmeshem, pełną mapą geometrii ani zatwierdzonym harmonogramem produkcyjnym.
+
+### 1D. Atlas szczegółowy v0.8 — sześć etapów
+
+[Atlas rysunków SVG](ostatnie-miasto/atlas-v08.svg) · [opis techniczny](ostatnie-miasto/projekt-v08.md) · [rejestr CSV](ostatnie-miasto/budynki-v08.csv) · [dane przestrzenne JSON](ostatnie-miasto/plan-v08.json).
+
+Wykonano sześć etapów w podanej kolejności: lokalne uliczki i przejścia pod zabudową; galerie i mosty; osada na palach; Upadła Dzielnica; oba cmentarze; numeracja i funkcje. Atlas zawiera 16 arkuszy (w tym dziesięć arkuszy numeracji). 425 zespołów budynkowych, 12 odrębnych miejsc, 34 łączników ulicznych, 6 przejść POD, 20 galerii GAL (w tym 6 nad osiami ulic), 30 obiektów na palach i 72 ruin. Zapisano przydział roboczych wysokości, status wejścia i identyfikatory. Zachowano bazowe rysunki v0.6/v0.7; lokalne szczegóły v0.8 mają pierwszeństwo, np. osada na palach. 9 wejść wymaga dalszego rozwiązania, 12 ruin świadomie bez wejścia, szczegóły w danych. Numeracja stabilna w obrębie projektu v0.8, nie zatwierdzona ostateczna geometria. Brak testów w silniku, pełnej walidacji nawigacji i kontroli wizualnej renderu.
 
 ## 2. Skala i przekrój pionowy
 
@@ -333,3 +339,5 @@ Normalność jest głównym motywem. Większość działań ma sens: ludzie jedz
 - v0.7 — osobny proceduralny SVG z pięcioma warstwami L0–L4, 13 łącznikami pionowymi V01–V13, rejestrem końców XY/Z i dwoma schematami przekrojów. Utrzymano bazowy rzut v0.6 i jego fortyfikacje; ustalono robocze wysokości, publiczną drogę na skalne półki i odrębne drogi do elity. Nie zmieniono geografii, dzielnic, populacji ani Biblii. Następny etap: walidacja geometryczna i greybox.
 
 - v0.7.1 — zapisano akceptację autora dla wielopoziomowej koncepcji v0.7 i motywu nakładających się przestrzeni użytkowych. Bez zmian geometrii map, Biblii lub kanonu kampanii; szczegóły techniczne nadal WiP.
+
+- v0.8 — atlas sześciu etapów, rejestr stabilnych numerów budynków, funkcji i lokalnych współrzędnych; nowe detale w osobnym katalogu. Zachowano bazowe mapy, mury, pięć poziomów, 2700 mieszkańców, oba cmentarze i tajemnicę Upadłej Dzielnicy. Projekt do review i weryfikacji geometrycznej.
