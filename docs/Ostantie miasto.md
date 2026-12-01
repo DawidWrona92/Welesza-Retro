@@ -1,5 +1,5 @@
 # Ostatnie Miasto — dokument projektowy WiP
-**Wersja 0.7 | 30.11.2026 | Status: WiP, do iteracji z autorem.**
+**Wersja 0.7.1 | 01.12.2026 | Status: WiP; koncepcja wielopoziomowa zaakceptowana przez autora.**
 
 Dokument rozwija [Biblię świata I](swiat.md#międzyświat--centralny-motyw-horroru-wschodniego-decyzja-autora-doprecyzowanie-05112026) i [Biblię świata II](welesza.md#ostatnie-miasto-na-wschodzie--pozory-normalności-pośród-majaku-decyzja-autora-05112026). Nie zastępuje Biblii, nie zmienia kanonu dema. Nazwa własna miasta nadal nieustalona; nazwy dzielnic robocze.
 
@@ -20,6 +20,8 @@ Dokument rozwija [Biblię świata I](swiat.md#międzyświat--centralny-motyw-hor
 - Miasto posiada Upadłą Dzielnicę: spalone i zniszczone ruiny jednej z większych dzielnic wschodnich, która rozwijała się w okresie największego rozkwitu. Najstarsi mieszkańcy pamiętają tragedię, ale nie chcą o niej opowiadać.
 - Sprzeczne opowieści: mgła zabrała mieszkańców; mieszkańcy jednej nocy oszaleli i pomordowali siebie oraz bliskich. Nikt nie zna pewnej przyczyny. Motyw Morii (zbyt chciwe poszukiwanie pozostałości Imperium, naruszenie czegoś, czego nie należało ruszać) jest kluczowym kierunkiem dramaturgicznym i miejską legendą, nie ujawnionym wyjaśnieniem kosmologii. „Puszcza wygrała bitwę z miastem” — autorski motyw klęski ekspansji.
 - Dwa bardzo mroczne cmentarze, oba wewnątrz czynnych murów miasta: większy dla pospólstwa i mniejszy dla uprzywilejowanych. Każdy ma osobny mur i kontrolowane wejście — „na wszelki wypadek”. Decyzja autora v0.5 zastępuje wcześniejszą propozycję jednej nekropolii na wschodniej półce. Nie są zamiennikiem Upadłej Dzielnicy.
+
+**[AKCEPTACJA AUTORA — 01.12.2026]** Koncepcja wielopoziomowego Ostatniego Miasta przedstawiona w v0.7 zostaje przyjęta jako kierunek dalszego projektowania. Pięć pasów wysokości L0–L4, komunikacja pionowa, odrębne publiczne dojścia do wysokiej zabudowy skalnej oraz kontrola dostępu do tarasów elity stanowią podstawę dalszego level designu. Charakterystyczny motyw przestrzenny: niezależne przestrzenie użytkowe nakładają się w rzucie XY — warsztaty i przejścia pod ulicami, ruch miejski na ulicy, galerie i kładki mieszkalne nad nią; domy mogą mieć wejścia z różnych wysokości. Nie jest to akceptacja finalnej geometrii produkcyjnej ani poszczególnych wymiarów, które pozostają WiP.
 
 **[PROPOZYCJE WiP]** Wszystkie pozostałe liczby, wymiary, nazwy robocze, władza, zasady dostępu, organizacja pracy, szczegółowe rozmieszczenie i sceny są propozycjami. Nie ustanawiają nowych faktów kosmologicznych.
 
@@ -106,6 +108,8 @@ Czynny system zamyka się przez M01 + M04 + B01 + B02. Dawny obwód korzysta z z
 **Następna iteracja mapy:** (a) rozrysować konkretne pierzeje i przejścia pod budynkami, zweryfikować robocze warstwy wysokości z §1C i doprecyzować indywidualne punkty wejścia; (b) sprawdzić, czy każda czynna dzielnica ma przejścia alternatywne bez omijania kontroli; (c) rozdzielić dojścia publiczne, służbowe i prywatne, zwłaszcza na tarasach; (d) dopracować pomosty i osadę na palach, nośność, wysoką wodę, dostawy i ewakuację; (e) zweryfikować funkcjonalne obrysy landmarków i szerokości ulic pod kamerę izometryczną. Rzut ma 294 zwykłe symbole zabudowy czynnych dzielnic (175 głównych i 119 uzupełniających po usunięciu 37 kolidujących obrysów w v0.5), dodatkowe wyróżnione landmarki, domy skalne i wodne oraz 69 zwykłych symboli ruin (54 główne i 15 uzupełniających); symbol może oznaczać zespół kilku budynków, nie finalną liczbę domów. Brak przypisania wysokości i geometrii wnętrz do każdego obrysu.
 
 ### 1C. Mapa wysokościowa v0.7 — pięć pasów wysokości i komunikacja 3D
+
+**Status: koncepcja zaakceptowana przez autora 01.12.2026.** Rysunki v0.7 pozostają bazą dalszych iteracji; szczegóły geometryczne podlegają walidacji.
 
 [Otwórz mapę wysokościową (SVG)](ostatnie-miasto-poziomy.svg). Pięć pełnych rzutów w tej samej siatce lokalnej co plan v0.6, dwa dodatkowe przekroje koncepcyjne N–S oraz rejestr łączników. Rysunki wektorowe proceduralne, bez generatora obrazów. Układ XY w metrach; północ u góry; Z = 0 m na przyjętym referencyjnym lustrze rzeki. Poziomy to pasy terenu i ruchu, nie piętra jednego budynku. Granice przedziałów należą do niższego pasma. Wysokości węzłów i rozmieszczenie głównych wejść są roboczymi wartościami, nie danymi z istniejącego modelu terenu.
 
@@ -327,3 +331,5 @@ Normalność jest głównym motywem. Większość działań ma sens: ludzie jedz
 - v0.6 — na życzenie autora rozdzielono fizyczne mury M01–M06, naturalne granice B01/B02 i umowne granice D. Wprowadzono drugi rzut w tym samym SVG, legendę, kody i przerwy w liniach przy bramach oraz skorygowano położenie i przebieg kilku dojść. 13 oznaczonych bram/punktów kontroli (w tym dawna brama w ruinach), 33 landmarki; bez zmiany powierzchni dzielnic, nekropolii i liczby mieszkańców. Przebieg fortyfikacji i dodatkowe przejścia pozostają WiP.
 
 - v0.7 — osobny proceduralny SVG z pięcioma warstwami L0–L4, 13 łącznikami pionowymi V01–V13, rejestrem końców XY/Z i dwoma schematami przekrojów. Utrzymano bazowy rzut v0.6 i jego fortyfikacje; ustalono robocze wysokości, publiczną drogę na skalne półki i odrębne drogi do elity. Nie zmieniono geografii, dzielnic, populacji ani Biblii. Następny etap: walidacja geometryczna i greybox.
+
+- v0.7.1 — zapisano akceptację autora dla wielopoziomowej koncepcji v0.7 i motywu nakładających się przestrzeni użytkowych. Bez zmian geometrii map, Biblii lub kanonu kampanii; szczegóły techniczne nadal WiP.
